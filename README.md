@@ -1,5 +1,7 @@
 # Aura AI — Intelligent Multimodal Chatbot
 
+**[Live demo](https://aura-ai-lemon-zeta.vercel.app/)** &nbsp;·&nbsp; **[Portfolio](https://portfolio-nishant-sahu1.vercel.app)**
+
 Aura AI is a modern, high-performance conversational AI application engineered with a decoupled architecture: a reactive **React + Vite** frontend, a secure **Node.js + Express** API gateway, **MongoDB Atlas** persistence with binary image storage, and real-time **Google Gemini** multimodal response streaming.
 
 Designed as an end-to-end portfolio project showcasing full-stack proficiency, production-grade error handling, Server-Sent Events (SSE), and defensive API design.
